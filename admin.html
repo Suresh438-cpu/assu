@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Admin — Assu Travels</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body data-page="admin">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-logo" aria-hidden="true">
+          <svg width="36" height="24" viewBox="0 0 48 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="8" width="36" height="16" rx="4" fill="url(#grad)"/>
+            <rect x="6" y="12" width="10" height="6" rx="1.5" fill="#ffffff" opacity="0.9"/>
+            <rect x="18" y="12" width="14" height="6" rx="1.5" fill="#ffffff" opacity="0.9"/>
+            <circle cx="10" cy="26" r="3" fill="#1f2937"/>
+            <circle cx="28" cy="26" r="3" fill="#1f2937"/>
+            <defs>
+              <linearGradient id="grad" x1="2" y1="8" x2="38" y2="24" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#22d3ee"/>
+                <stop offset="1" stop-color="#fb7185"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">Assu Travels</span>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="passenger.html">Passenger Care</a>
+        <a href="track.html">Track</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero">
+        <h1>Admin</h1>
+        <p>Enter password to view all passenger details.</p>
+      </section>
+
+      <section class="admin-login" id="adminLogin">
+        <article class="card">
+          <h3>Admin Login</h3>
+          <form id="adminForm" novalidate>
+            <div class="form-row">
+              <label for="adminPass">Password</label>
+              <input id="adminPass" name="password" type="password" placeholder="Enter password" required />
+            </div>
+            <div class="hero-actions" style="justify-content:flex-start">
+              <button type="submit" class="btn btn-accent">Login</button>
+            </div>
+            <p id="adminStatus" class="muted" role="status"></p>
+            <p class="muted">Hint for testing: <span class="code">709</span></p>
+          </form>
+        </article>
+      </section>
+
+      <section id="adminContent" style="display:none">
+        <article class="card">
+          <h3>Passenger Details</h3>
+          <table class="table" id="adminPassengerTable" aria-label="Passenger list">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Address</th>
+                <th>Location Point</th>
+                <th>Phone</th>
+              </tr>
+            </thead>
+            <tbody id="adminPassengerBody"></tbody>
+          </table>
+        </article>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Assu Travels. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

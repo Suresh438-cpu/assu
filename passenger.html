@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Passenger Care — Assu Travels</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body data-page="passenger">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Assu Travels home">
+        <span class="brand-logo" aria-hidden="true">
+          <svg width="36" height="24" viewBox="0 0 48 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="8" width="36" height="16" rx="4" fill="url(#grad)"/>
+            <rect x="6" y="12" width="10" height="6" rx="1.5" fill="#ffffff" opacity="0.9"/>
+            <rect x="18" y="12" width="14" height="6" rx="1.5" fill="#ffffff" opacity="0.9"/>
+            <circle cx="10" cy="26" r="3" fill="#1f2937"/>
+            <circle cx="28" cy="26" r="3" fill="#1f2937"/>
+            <defs>
+              <linearGradient id="grad" x1="2" y1="8" x2="38" y2="24" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#22d3ee"/>
+                <stop offset="1" stop-color="#fb7185"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">Assu Travels</span>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="passenger.html">Passenger Care</a>
+        <a href="track.html">Track</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero">
+        <h1>Passenger Care</h1>
+        <p>Manage passenger details: name, address, location point, and phone.</p>
+      </section>
+      <section class="section-row">
+        <article class="card">
+          <h3>Add Passenger</h3>
+          <form id="passengerForm" class="grid-2" novalidate>
+            <div>
+              <label for="pname">Name</label>
+              <input id="pname" name="name" type="text" class="inline-input" placeholder="Full name" required />
+            </div>
+            <div>
+              <label for="pphone">Phone</label>
+              <input id="pphone" name="phone" type="tel" class="inline-input" placeholder="Phone number" required />
+            </div>
+            <div>
+              <label for="paddress">Address</label>
+              <input id="paddress" name="address" type="text" class="inline-input" placeholder="Street, City" required />
+            </div>
+            <div>
+              <label for="plocation">Location Point</label>
+              <input id="plocation" name="location" type="text" class="inline-input" placeholder="Pickup/Drop point" required />
+            </div>
+            <div class="hero-actions" style="justify-content:flex-start">
+              <button type="submit" class="btn btn-accent">Add Passenger</button>
+              <button type="reset" class="btn btn-outline">Reset</button>
+            </div>
+            <p id="pStatus" class="muted" role="status"></p>
+          </form>
+        </article>
+        <article class="card">
+          <h3>Passengers</h3>
+          <table class="table" id="passengerTable" aria-label="Passenger list">
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Address</th>
+                <th>Location Point</th>
+                <th>Phone</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="passengerBody">
+              <!-- Rows injected by JS -->
+            </tbody>
+          </table>
+        </article>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Assu Travels. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

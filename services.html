@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Services — Assu Travels</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body data-page="services">
+    <header class="site-header">
+      <a class="brand" href="index.html">
+        <span class="brand-logo" aria-hidden="true">
+          <svg width="36" height="24" viewBox="0 0 48 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="8" width="36" height="16" rx="4" fill="url(#grad)"/>
+            <rect x="6" y="12" width="10" height="6" rx="1.5" fill="#ffffff" opacity="0.9"/>
+            <rect x="18" y="12" width="14" height="6" rx="1.5" fill="#ffffff" opacity="0.9"/>
+            <circle cx="10" cy="26" r="3" fill="#1f2937"/>
+            <circle cx="28" cy="26" r="3" fill="#1f2937"/>
+            <defs>
+              <linearGradient id="grad" x1="2" y1="8" x2="38" y2="24" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#22d3ee"/>
+                <stop offset="1" stop-color="#fb7185"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">Assu Travels</span>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="passenger.html">Passenger Care</a>
+        <a href="track.html">Track</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </header>
+    <main>
+      <section class="page-hero">
+        <h1>Our Services</h1>
+        <p>Everything you need for smooth bus journeys — clear, fast, and reliable.</p>
+      </section>
+      <section class="content-grid">
+        <article class="card service-card">
+          <h3>Bus Timings</h3>
+          <p>Browse departure and arrival times across all routes, updated live.</p>
+          <div class="card-meta">
+            <span class="tag">Schedule</span>
+            <span class="tag">Live</span>
+          </div>
+        </article>
+        <article class="card service-card">
+          <h3>Bus Availability</h3>
+          <p>Check seat availability to plan your trip without surprises.</p>
+          <div class="card-meta">
+            <span class="tag">Seats</span>
+            <span class="tag">Status</span>
+          </div>
+        </article>
+        <article class="card service-card">
+          <h3>Bus Routes</h3>
+          <p>Explore detailed route maps, key stops, and transfer points.</p>
+          <div class="card-meta">
+            <span class="tag">Map</span>
+            <span class="tag">Stops</span>
+          </div>
+          <div class="hero-actions" style="justify-content:flex-start">
+            <a class="btn btn-outline" href="track.html">Track Route</a>
+          </div>
+        </article>
+        <article class="card service-card">
+          <h3>Passenger Care</h3>
+          <p>View and manage passenger details like name, address, location and phone.</p>
+          <div class="card-meta">
+            <span class="tag">Profile</span>
+            <span class="tag">CRUD</span>
+          </div>
+          <div class="hero-actions" style="justify-content:flex-start">
+            <a class="btn btn-outline" href="passenger.html">Open Passenger Care</a>
+          </div>
+        </article>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Assu Travels. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

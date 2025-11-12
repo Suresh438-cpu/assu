@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Assu Travels — Bus Travels</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body data-page="home">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Assu Travels home">
+        <span class="brand-logo" aria-hidden="true">
+          <!-- Simple bus logo SVG -->
+          <svg width="36" height="24" viewBox="0 0 48 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="2" y="8" width="36" height="16" rx="4" fill="url(#grad)"/>
+            <rect x="6" y="12" width="10" height="6" rx="1.5" fill="#ffffff" opacity="0.9"/>
+            <rect x="18" y="12" width="14" height="6" rx="1.5" fill="#ffffff" opacity="0.9"/>
+            <circle cx="10" cy="26" r="3" fill="#1f2937"/>
+            <circle cx="28" cy="26" r="3" fill="#1f2937"/>
+            <defs>
+              <linearGradient id="grad" x1="2" y1="8" x2="38" y2="24" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#22d3ee"/>
+                <stop offset="1" stop-color="#fb7185"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">Assu Travels</span>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="passenger.html">Passenger Care</a>
+        <a href="track.html">Track</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1 class="hero-title">Assu Travels</h1>
+        <p class="hero-subtitle">Modern, comfortable, and reliable bus journeys — simplified.</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="services.html">View Services</a>
+          <a class="btn btn-outline" href="track.html">Track a Bus</a>
+        </div>
+      </section>
+
+      <section class="features">
+        <div class="feature">
+          <div class="icon">
+            <span class="emoji" aria-hidden="true">🚌</span>
+          </div>
+          <h3>Real-time Tracking</h3>
+          <p>Stay informed with live bus locations and start/stop times.</p>
+        </div>
+        <div class="feature">
+          <div class="icon">
+            <span class="emoji" aria-hidden="true">⏱️</span>
+          </div>
+          <h3>Accurate Timings</h3>
+          <p>Plan confidently with up-to-date schedules across all routes.</p>
+        </div>
+        <div class="feature">
+          <div class="icon">
+            <span class="emoji" aria-hidden="true">🧑‍💼</span>
+          </div>
+          <h3>Passenger Care</h3>
+          <p>Seamless booking and helpful details to make travel effortless.</p>
+        </div>
+      </section>
+
+      <section class="cta">
+        <h2>Ready to ride?</h2>
+        <p>Explore timings, availability, and routes or track a bus now.</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="services.html">Explore Services</a>
+          <a class="btn btn-outline" href="contact.html">Contact Us</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Assu Travels. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
